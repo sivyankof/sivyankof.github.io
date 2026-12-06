@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sivyankof.github.io/arcanum/sitemap.xml
+Sitemap: https://sivyankof.github.io/tippy-treats-site/sitemap.xml
